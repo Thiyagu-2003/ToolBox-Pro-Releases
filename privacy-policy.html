@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ToolBox Pro</title>
+  <meta name="description" content="Official privacy policy for ToolBox Pro — offline-first utilities with AES-256-GCM encryption and zero tracking." />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-soft: #f1f5f9;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #ea580c;
+      --accent-soft: rgba(234, 88, 12, 0.10);
+      --green: #059669;
+      --green-soft: rgba(5, 150, 105, 0.12);
+      --teal: #0d9488;
+      --teal-soft: rgba(13, 148, 136, 0.12);
+      --blue: #2563eb;
+      --blue-soft: rgba(37, 99, 235, 0.12);
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-soft: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #243247;
+        --accent-soft: rgba(234, 88, 12, 0.18);
+        --green-soft: rgba(16, 185, 129, 0.16);
+        --teal-soft: rgba(20, 184, 166, 0.16);
+        --blue-soft: rgba(59, 130, 246, 0.16);
+        --shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background:
+        radial-gradient(circle at 12% 0%, var(--accent-soft), transparent 42%),
+        radial-gradient(circle at 90% 10%, var(--teal-soft), transparent 38%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 32px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--green-soft);
+      color: var(--green);
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 16px;
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 4vw, 38px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 16px;
+      max-width: 66ch;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      font-size: 13px;
+      color: var(--muted);
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .meta-row strong { color: var(--text); }
+
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .stat {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .stat-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .stat-value {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .stat-note {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 26px 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 18.5px;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .card p {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+
+    .card p:last-child { margin-bottom: 0; }
+
+    .perm-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .perm {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+
+    .perm-title {
+      font-weight: 700;
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+
+    .perm-desc {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    ul.clean {
+      margin: 10px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    ul.clean li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 10px;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    ul.clean li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    ul.clean strong, .card p strong { color: var(--text); }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 600px) {
+      .wrap { padding: 20px 14px 48px; }
+      .hero { padding: 24px 20px; border-radius: 20px; }
+      .card { padding: 20px; border-radius: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="badge"><span class="dot"></span>Offline-First &amp; Privacy-Focused</div>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">
+        ToolBox Pro is engineered so your everyday files, finances, notes, and saved passwords
+        stay under your control — directly on your device, with zero accounts and zero ads.
+      </p>
+      <div class="meta-row">
+        <span><strong>App:</strong> ToolBox Pro</span>
+        <span><strong>Effective Date:</strong> December 25, 2026</span>
+        <span><strong>Data Collection:</strong> None by developer</span>
+      </div>
+    </header>
+
+    <section class="highlights" aria-label="Privacy at a glance">
+      <div class="stat">
+        <div class="stat-label">Accounts &amp; Ads</div>
+        <div class="stat-value">Zero</div>
+        <div class="stat-note">No sign-in, no trackers, no analytics SDKs.</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Password Vault</div>
+        <div class="stat-value">AES-256-GCM</div>
+        <div class="stat-note">Key stored in Android Keystore / iOS Keychain.</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Backups</div>
+        <div class="stat-value">Passphrase Locked</div>
+        <div class="stat-note">PBKDF2-HMAC-SHA256 + AES-256-GCM encryption.</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">1</span>Data Stored Locally on Your Device</h2>
+      <p>
+        Everything you create inside ToolBox Pro is saved locally on your device — including preferences,
+        favorites, calculation and QR scan history, Expense Tracker transactions and budgets, notes,
+        calendar events, to-dos, reminders, Entertainment Tracker watchlists, and Slate drawings.
+      </p>
+      <ul class="clean">
+        <li><strong>Encrypted Password Vault:</strong> Saved credentials are never written in plaintext.
+          They are encrypted at rest with <strong>AES-256-GCM</strong> using a randomly generated 256-bit key
+          protected by Android Keystore / iOS Keychain.</li>
+        <li><strong>Encrypted <code>.tbpbackup</code> Files:</strong> Whenever you include Saved Passwords
+          in a backup, they are encrypted with your chosen passphrase using <strong>PBKDF2-HMAC-SHA256</strong>
+          (120,000 iterations) and <strong>AES-256-GCM</strong>. You can also encrypt the entire backup before
+          saving it to Google Drive or local storage. Forgotten passphrases cannot be recovered.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">2</span>Device Permissions &amp; Why They Are Needed</h2>
+      <p>Permissions are requested only when you use the corresponding feature:</p>
+      <div class="perm-grid">
+        <div class="perm">
+          <div class="perm-title">Camera</div>
+          <p class="perm-desc">Used only for QR/Barcode scanning and the Document Scanner. Frames are processed on-device and never uploaded by us.</p>
+        </div>
+        <div class="perm">
+          <div class="perm-title">Microphone</div>
+          <p class="perm-desc">Activated only on explicit tap for Voice Dictation, Mic Tester, or Sound-Level Estimator. Stops immediately when backgrounded.</p>
+        </div>
+        <div class="perm">
+          <div class="perm-title">Notifications</div>
+          <p class="perm-desc">Used locally on your device to deliver reminders and alerts you schedule.</p>
+        </div>
+        <div class="perm">
+          <div class="perm-title">Vibration</div>
+          <p class="perm-desc">Used for optional haptic feedback and the Vibration Tester utility.</p>
+        </div>
+        <div class="perm">
+          <div class="perm-title">Internet</div>
+          <p class="perm-desc">Used exclusively for the optional online features listed in Section 3.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">3</span>Optional Online Features &amp; Third-Party SDKs</h2>
+      <ul class="clean">
+        <li><strong>Entertainment Tracker Auto-Fetch &amp; Posters:</strong> The app connects to the internet
+          only when you tap <em>Auto-Fetch</em> to look up title metadata/ratings or display a remote cover
+          poster URL you added.</li>
+        <li><strong>Google Fonts:</strong> Font assets may be fetched over HTTPS when not already cached locally.</li>
+        <li><strong>Google ML Kit (On-Device):</strong> Powers OCR text recognition and document scanning.
+          Processing runs on-device under Google Play Services standard terms.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">4</span>Data Sharing, Children &amp; Deletion</h2>
+      <ul class="clean">
+        <li><strong>No Selling or Sharing:</strong> We never sell, rent, or transmit your personal data to
+          external servers. Data leaves your device only when you explicitly choose to share or export a
+          file (PDF, CSV, or <code>.tbpbackup</code>).</li>
+        <li><strong>Children's Privacy:</strong> ToolBox Pro is not directed at children under 13 and does not
+          knowingly collect personal information from children.</li>
+        <li><strong>Full Control &amp; Deletion:</strong> Delete individual items or clear all data directly
+          inside the app, or remove all local data permanently by clearing app storage or uninstalling ToolBox Pro.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">5</span>Updates &amp; Contact</h2>
+      <p>
+        If this Privacy Policy is updated, the revised effective date will appear at the top of this page.
+        For any privacy-related questions, please reach out via the developer support email listed on the
+        ToolBox Pro Google Play Store listing.
+      </p>
+    </section>
+
+    <footer class="footer">
+      ToolBox Pro &middot; Offline-First Utility Suite &middot; Your data stays on your device.
+    </footer>
+  </div>
+</body>
+</html>
